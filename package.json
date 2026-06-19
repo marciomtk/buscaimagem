@@ -1,0 +1,15 @@
+{
+  "name": "image-search-api",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "API REST para busca de imagens de produtos por nome e código de barras",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "build": "node --check server.js && node --check src/imageSearch.js && echo 'Build OK'"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
